@@ -8,4 +8,4 @@ export default function ContactForm(){const [status,setStatus]=useState('');cons
 <label>A little about your pet<textarea name="message" required minLength={10} maxLength={4000} rows={4} placeholder="Their size, personality, routine, and anything I should know…"/></label>
 <div className="honey" aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off"/></label></div>
 <p className="form-note">This is an inquiry, not a confirmed booking. Your details are used to respond to your request. <a href="/privacy">Privacy details</a>.</p>
-<button className="button" disabled={busy} type="submit">{busy?'Saving your inquiry…':done?'Send another inquiry':'Say hello to Leo'} <span>↗</span></button><p role="status" className="form-status">{status}</p></form>}
+<button className="button" disabled={busy} type="submit">{busy?'Saving your inquiry…':done?'Send another inquiry':'Say hello to Leo'} <span>↗</span></button><p role="status" className="form-status">{status}</p><p className="form-note">Prefer email? <a href="mailto:leo@boulderbestfriend.com">leo@boulderbestfriend.com</a></p></form>}
